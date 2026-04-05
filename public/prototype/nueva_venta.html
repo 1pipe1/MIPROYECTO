@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Nueva venta — Prototipo</title>
+    <link rel="stylesheet" href="/prototype/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Nueva venta</h1>
+        <div class="nav">
+          <a class="btn" href="/prototype/inventario.html">Volver</a>
+          <a class="btn" href="/prototype/dashboard.html">Dashboard</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <form>
+          <div class="form-row">
+            <div class="form-col">
+              <input class="input" placeholder="Producto (buscar)" />
+            </div>
+            <div class="form-col">
+              <select class="input">
+                <option>Variante</option>
+              </select>
+            </div>
+            <div style="width: 120px">
+              <input
+                class="input"
+                placeholder="Cantidad"
+                type="number"
+                min="1"
+              />
+            </div>
+          </div>
+          <div style="margin-top: 12px">
+            <button class="btn">Registrar venta</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="footer">Prototipo estático — Fase 1: Maquetación</div>
+    </div>
+  </body>
+</html>

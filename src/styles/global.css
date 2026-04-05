@@ -1,0 +1,165 @@
+:root {
+  --bg: #f7f7f7;
+  --surface: #ffffff;
+  --text: #222222;
+  --muted: #6b6b6b;
+  --accent: #6c757d;
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family:
+    system-ui,
+    Segoe UI,
+    Roboto,
+    "Helvetica Neue",
+    Arial;
+}
+
+/* App shell */
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+.sidebar {
+  width: 220px;
+  padding: 20px;
+  background: var(--surface);
+  border-right: 1px solid #eee;
+}
+.brand {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.nav-link {
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: var(--text);
+  text-decoration: none;
+}
+.nav-link:hover {
+  background: #f0f0f0;
+}
+.main-area {
+  flex: 1;
+  background: var(--bg);
+  padding: 24px;
+}
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.app-main {
+  background: var(--surface);
+  padding: 16px;
+  border-radius: 8px;
+  min-height: 60vh;
+}
+
+.app-root {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0;
+}
+header h1 {
+  font-size: 1.25rem;
+  margin: 0 0 12px;
+}
+
+/* Common UI tokens */
+.btn {
+  background: var(--accent);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  border: none;
+}
+.card {
+  background: var(--surface);
+  padding: 14px;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06);
+}
+.grid {
+  display: grid;
+  gap: 16px;
+}
+.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.product {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #eee;
+}
+.product img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.product .meta {
+  flex: 1;
+}
+.small {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.form-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.input,
+textarea,
+select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  width: 100%;
+}
+.form-col {
+  flex: 1;
+  min-width: 160px;
+}
+.footer {
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 800px) {
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+  .app-shell {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+  }
+}

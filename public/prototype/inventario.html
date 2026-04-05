@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Inventario — Prototipo</title>
+    <link rel="stylesheet" href="/prototype/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Inventario</h1>
+        <div class="nav">
+          <a class="btn" href="/prototype/nueva_venta.html">Nueva venta</a>
+          <a class="btn" href="/prototype/dashboard.html">Dashboard</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="form-row">
+          <div class="form-col">
+            <input class="input" placeholder="Buscar producto..." />
+          </div>
+          <div style="width: 160px">
+            <select class="input">
+              <option>Todos los colores</option>
+            </select>
+          </div>
+          <div style="width: 160px">
+            <select class="input">
+              <option>Todos los gramajes</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="list" style="margin-top: 14px">
+        <a class="product" href="/prototype/producto.html">
+          <img src="https://via.placeholder.com/64" alt="" />
+          <div class="meta">
+            <div><strong>Camisa básica</strong></div>
+            <div class="small">SKU: CAM-001 • Azul • 180g • Stock: 12</div>
+          </div>
+          <div class="small">$12.00</div>
+        </a>
+
+        <a class="product" href="/prototype/producto.html">
+          <img src="https://via.placeholder.com/64" alt="" />
+          <div class="meta">
+            <div><strong>Camisa premium</strong></div>
+            <div class="small">SKU: CAM-002 • Blanco • 220g • Stock: 6</div>
+          </div>
+          <div class="small">$18.00</div>
+        </a>
+      </div>
+
+      <div class="footer">Prototipo estático — Fase 1: Maquetación</div>
+    </div>
+  </body>
+</html>
